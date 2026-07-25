@@ -76,6 +76,15 @@ AI coding agent 写程序的问题不是不会写，是**没有纪律**。它会
 
 ### Claude Code
 
+**方式一：plugin marketplace（最快）**
+
+```
+/plugin marketplace add Hayatelin/agent-skills-zh-CN
+/plugin install agent-skills-zh-CN@agent-skills-zh-CN
+```
+
+**方式二：手动复制**
+
 ```bash
 git clone https://github.com/Hayatelin/agent-skills-zh-CN.git
 cp -r agent-skills-zh-CN/skills/* ~/.claude/skills/
@@ -126,7 +135,7 @@ cp -r agent-skills-zh-CN/skills/test-driven-development ~/.claude/skills/
 
 **完整翻译，没有摘要。** 24 个 skill 共 27 个文件、约 7000 行，逐行对照翻译，章节数、表格数、代码区块数与原文完全一致。
 
-**中英夹杂是刻意的。** 台湾工程圈本来就这样讲话。“review 这个 PR”比“审查这个合并请求”自然，`commit`、`merge`、`deploy`、`lint`、`build` 这类词保留英文；“依赖包”、“重构”、“异步”这类有稳定中译的则用中文。全篇术语一致。
+**中英夹杂是刻意的。** 中文工程圈本来就这样讲话。“review 这个 PR”比“审查这个合并请求”自然，`commit`、`merge`、`deploy`、`lint`、`build` 这类词保留英文；“依赖包”、“重构”、“异步”这类有稳定中译的则用中文。全篇术语一致。
 
 **要被拷贝使用的内容不翻。** 代码、YAML、指令、review checklist 模板、给 agent 的 prompt 范例——这些是要直接被拿去用的，翻了就坏了。只有代码里的说明性注释会翻成中文。
 
