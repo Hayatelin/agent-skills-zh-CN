@@ -15,7 +15,7 @@ description: 对前端、后端、查询与数据库进行应用程序性能优�
 - 用户或监控反馈变慢
 - Core Web Vitals 分数低于门槛
 - 你怀疑某个变更引入了性能退化
-- 建置处理大型数据集或高流量的功能
+- 构建处理大型数据集或高流量的功能
 
 **不适用时机：**在有问题的证据之前不要优化。过早优化增加的复杂度，比它换来的性能更贵。
 
@@ -244,7 +244,7 @@ function TaskStats({ tasks }: Props) {
 
 ```typescript
 // 现代 bundler（Vite、webpack 5+）会自动对 named import 做 tree-shaking，
-// 前提是该依赖包出货 ESM 且在 package.json 标了 `sideEffects: false`。
+// 前提是该依赖包发布 ESM 且在 package.json 标了 `sideEffects: false`。
 // 改 import 写法前先 profile——真正的收益来自 splitting 和 lazy loading。
 
 // 好例子：重量级、少用的功能用动态 import

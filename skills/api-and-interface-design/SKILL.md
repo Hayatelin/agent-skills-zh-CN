@@ -17,7 +17,7 @@ description: 引导设计稳定的 API 与接口。Use when designing APIs, modu
 - 制定会影响 API 形状的数据库 schema
 - 变更既有的公开接口
 
-## 内核原则
+## 核心原则
 
 ### Hyrum's Law（海勒姆定律）
 

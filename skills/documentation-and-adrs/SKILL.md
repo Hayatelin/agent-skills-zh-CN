@@ -14,7 +14,7 @@ description: 记录决策与文档。Use when making architectural decisions, ch
 - 做出重大架构决策
 - 在多个相互竞争的做法之间抉择
 - 添加或变更公开 API
-- 出货一个改变用户可见行为的功能
+- 发布一个改变用户可见行为的功能
 - 让新团队成员（或 agent）上手项目
 - 发现自己一再解释同一件事的时候
 
@@ -230,7 +230,7 @@ paths:
 
 ## Changelog 维护
 
-已出货的功能：
+已发布的功能：
 
 ```markdown
 # Changelog

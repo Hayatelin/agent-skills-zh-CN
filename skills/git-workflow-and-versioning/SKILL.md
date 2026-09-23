@@ -13,7 +13,7 @@ Git 是你的安全网。把 commit 当存盘点、branch 当沙盒、history �
 
 随时。每一次代码变更都要走 git。
 
-## 内核原则
+## 核心原则
 
 ### 主干开发（Trunk-Based Development，建议采用）
 
@@ -333,7 +333,7 @@ Changelog 不是 `git log`。它是经过整理、面向使用方的回答：“
 - Commit 了 `node_modules/`、`.env` 或 build 产物
 - 长寿分支与 main 严重发散
 - 对共享分支 force push
-- 破坏性变更以 minor 或 patch 版本号出货
+- 破坏性变更以 minor 或 patch 版本号发布
 - Release 没打 tag，或版本号手动改到和 tag 不同步
 - 面向用户的 release 没有 changelog 条目，或 changelog 只是倾倒的 commit 消息
 

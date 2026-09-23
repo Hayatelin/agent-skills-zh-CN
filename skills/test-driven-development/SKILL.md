@@ -330,9 +330,9 @@ describe('TaskService', () => {
 | **Console** | 永远 | production 质量的代码应该零 error、零 warning |
 | **Network** | API 问题 | 状态码、payload 结构、耗时、CORS 错误 |
 | **DOM** | UI bug | 元素结构、属性、accessibility tree |
-| **Styles** | 版面问题 | 实际 computed style 与预期的差异、优先级冲突 |
+| **Styles** | 布局问题 | 实际 computed style 与预期的差异、优先级冲突 |
 | **Performance** | 页面很慢 | LCP、CLS、INP、long task（>50ms） |
-| **Screenshots** | 视觉变更 | CSS 与版面变更的前后对照 |
+| **Screenshots** | 视觉变更 | CSS 与布局变更的前后对照 |
 
 ### 安全界线
 

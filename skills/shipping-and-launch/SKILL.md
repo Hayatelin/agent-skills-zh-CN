@@ -1,13 +1,13 @@
 ---
 name: shipping-and-launch
-description: 为正式上线做好准备。适用于准备部署到 production、需要上线前检查清单、建置监控、规划分阶段发布，或需要回滚策略的时候。Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
+description: 为正式上线做好准备。适用于准备部署到 production、需要上线前检查清单、构建监控、规划分阶段发布，或需要回滚策略的时候。Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
 ---
 
-# 出货与上线（Shipping and Launch）
+# 发布与上线（Shipping and Launch）
 
 ## 概观
 
-有信心地出货。目标不只是把东西部署上去——而是安全地部署：监控就位、回滚方案备妥、清楚知道成功长什么样子。每一次上线都应该是可逆的、可观测的、渐进的。
+有信心地发布。目标不只是把东西部署上去——而是安全地部署：监控就位、回滚方案备妥、清楚知道成功长什么样子。每一次上线都应该是可逆的、可观测的、渐进的。
 
 ## 适用时机
 
@@ -68,7 +68,7 @@ description: 为正式上线做好准备。适用于准备部署到 production�
 
 ### 文档
 
-- [ ] README 已更新任何新的环境建置需求
+- [ ] README 已更新任何新的环境构建需求
 - [ ] API 文档为最新状态
 - [ ] 架构决策都已写成 ADR
 - [ ] Changelog 已更新
@@ -76,7 +76,7 @@ description: 为正式上线做好准备。适用于准备部署到 production�
 
 ## Feature Flag 策略
 
-把功能藏在 feature flag 后面出货，让“部署”与“发布”脱钩：
+把功能藏在 feature flag 后面发布，让“部署”与“发布”脱钩：
 
 ```typescript
 // 检查 feature flag

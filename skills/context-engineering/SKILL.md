@@ -7,7 +7,7 @@ description: 优化 agent 的 context 设置。Use when starting a new session, 
 
 ## 概观
 
-在对的时机喂给 agent 对的信息。context 是影响 agent 输出质量最大的单一杠杆——给太少 agent 会产生幻觉，给太多则会失焦。context engineering 是一种刻意策展的实务：agent 该看到什么、何时看到、以及内容如何组织。
+在对的时机喂给 agent 对的信息。context 是影响 agent 输出质量最大的单一杠杆——给太少 agent 会产生幻觉，给太多则会失焦。context engineering 是一种刻意策展的实践：agent 该看到什么、何时看到、以及内容如何组织。
 
 ## 使用时机
 

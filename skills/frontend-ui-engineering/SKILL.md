@@ -1,6 +1,6 @@
 ---
 name: frontend-ui-engineering
-description: 打造 production 质量、无障碍、响应式的用户接口。适用于创建或修改接口与页面、创建组件、实现版面、符合 WCAG 无障碍要求、管理状态，或当产出需要具备 production 质感、而非一眼就看出是 AI 生成的时候。Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.
+description: 打造 production 质量、无障碍、响应式的用户接口。适用于创建或修改接口与页面、创建组件、实现布局、符合 WCAG 无障碍要求、管理状态，或当产出需要具备 production 质感、而非一眼就看出是 AI 生成的时候。Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.
 ---
 
 # 前端 UI 工程
@@ -13,7 +13,7 @@ description: 打造 production 质量、无障碍、响应式的用户接口。�
 
 - 创建新的 UI 组件或页面
 - 修改既有的用户接口
-- 实现响应式版面
+- 实现响应式布局
 - 加入交互或状态管理
 - 修复视觉或 UX 问题
 
@@ -124,13 +124,13 @@ AI 生成的 UI 有一眼可辨的固定套路，全部都要避免：
 | 什么都用紫色/靛蓝 | 模型缺省挑视觉上“安全”的色盘，让每个 app 长得一模一样 | 使用项目实际的色彩调色板 |
 | 到处都是渐层 | 渐层增加视觉噪音，和多数设计系统相冲 | 平面色或符合设计系统的低调渐层 |
 | 什么都圆角到底（rounded-2xl） | 圆角开到最大是在传达“友善”，却无视真实设计中圆角半径的层级 | 依设计系统使用一致的 border-radius |
-| 制式 hero 区块 | 套模板的版面，和实际内容或用户需求毫无关联 | 内容优先的版面 |
-| Lorem ipsum 式的文案 | 占位文本会掩盖真实内容才会暴露的版面问题（长度、换行、溢出） | 贴近真实的占位内容 |
+| 制式 hero 区块 | 套模板的布局，和实际内容或用户需求毫无关联 | 内容优先的布局 |
+| Lorem ipsum 式的文案 | 占位文本会掩盖真实内容才会暴露的布局问题（长度、换行、溢出） | 贴近真实的占位内容 |
 | 到处塞超大 padding | 均一的大留白摧毁视觉层级，浪费屏幕空间 | 一致的间距尺度 |
-| 罐头卡片网格 | 均一网格是版面上的偷懒，无视信息优先序与扫视动线 | 目的导向的版面 |
+| 罐头卡片网格 | 均一网格是布局上的偷懒，无视信息优先序与扫视动线 | 目的导向的布局 |
 | 阴影堆满的设计 | 层层阴影堆出的立体感会和内容抢注意力，还拖慢低级设备的渲染 | 低调阴影或不用阴影，除非设计系统有规范 |
 
-### 间距与版面
+### 间距与布局
 
 使用一致的间距尺度，不要自己发明数值：
 
@@ -313,7 +313,7 @@ function useToggleTask() {
 - 缺少错误状态、加载状态或空状态
 - 没有做键盘导览测试
 - 只靠颜色表达状态（红/绿但没有文本或图标）
-- 千篇一律的“AI 长相”（紫色渐层、超大卡片、罐头版面）
+- 千篇一律的“AI 长相”（紫色渐层、超大卡片、罐头布局）
 
 ## 验证
 

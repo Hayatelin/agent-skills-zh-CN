@@ -15,7 +15,7 @@ AI coding agent 写程序的问题不是不会写，是**没有纪律**。它会
 这 24 个 skill 就是把“资深工程师会怎么做”写成明确规则。装上去之后，agent 在设计 API 时会自动套用 API 设计规范、在写 UI 时套用前端工程规范、在 review 前套用五轴审查清单。
 
 ```
-  定义            规划            建置            验证            审查            出货
+  定义            规划            构建            验证            审查            发布
  ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐
  │ 构想 │ ───▶ │ 规格 │ ───▶ │ 实现 │ ───▶ │ 测试 │ ───▶ │ 质量 │ ───▶ │ 上线 │
  │ 打磨 │      │ PRD  │      │ 程序 │      │ 调试 │      │ 关卡 │      │      │
@@ -35,7 +35,7 @@ AI coding agent 写程序的问题不是不会写，是**没有纪律**。它会
 | `spec-driven-development` | 先有规格才有代码 |
 | `planning-and-task-breakdown` | 拆成小的、原子性的任务 |
 
-**建置**
+**构建**
 
 | Skill | 做什么 |
 |---|---|
@@ -44,7 +44,7 @@ AI coding agent 写程序的问题不是不会写，是**没有纪律**。它会
 | `source-driven-development` | 从既有代码推导，不凭空想像 |
 | `doubt-driven-development` | 对自己的假设保持怀疑 |
 | `api-and-interface-design` | 接口设计规范 |
-| `frontend-ui-engineering` | 前端工程实务 |
+| `frontend-ui-engineering` | 前端工程实践 |
 | `context-engineering` | 管理 agent 的上下文预算 |
 
 **验证与审查**
@@ -59,11 +59,11 @@ AI coding agent 写程序的问题不是不会写，是**没有纪律**。它会
 | `security-and-hardening` | 安全检查与加固 |
 | `observability-and-instrumentation` | 可观测性与埋点 |
 
-**出货与维护**
+**发布与维护**
 
 | Skill | 做什么 |
 |---|---|
-| `shipping-and-launch` | 更快出货反而更安全 |
+| `shipping-and-launch` | 更快发布反而更安全 |
 | `ci-cd-and-automation` | CI/CD 与自动化 |
 | `git-workflow-and-versioning` | Git 工作流与版本管理 |
 | `deprecation-and-migration` | 弃用与迁移策略 |

@@ -7,11 +7,11 @@ description: 强化代码以抵御漏洞。Use when handling user input, authent
 
 ## 概观
 
-Web 应用程序的安全优先开发实务。把每一笔外部输入当成恶意的、每一个 secret 当成神圣不可泄漏的、每一个授权检查当成强制的。安全不是一个阶段——它是对每一行接触用户数据、身分验证或外部系统的代码的约束。
+Web 应用程序的安全优先开发实践。把每一笔外部输入当成恶意的、每一个 secret 当成神圣不可泄漏的、每一个授权检查当成强制的。安全不是一个阶段——它是对每一行接触用户数据、身分验证或外部系统的代码的约束。
 
 ## 使用时机
 
-- 建置任何接受用户输入的东西
+- 构建任何接受用户输入的东西
 - 实现身分验证（authentication）或授权（authorization）
 - 保存或传输敏感数据
 - 集成外部 API 或服务
@@ -30,7 +30,7 @@ Web 应用程序的安全优先开发实务。把每一笔外部输入当成恶�
 |---|---|---|
 | **S**poofing（冒充） | 有人能冒充用户或服务吗？ | 身分验证、签章验证 |
 | **T**ampering（窜改） | 数据在传输或保存时能被改吗？ | 完整性检查、参数化查询、HTTPS |
-| **R**epudiation（否认） | 操作事后能被否认吗？ | 安全事件的稽核日志 |
+| **R**epudiation（否认） | 操作事后能被否认吗？ | 安全事件的审计日志 |
 | **I**nformation disclosure（信息泄漏） | 数据会外泄吗？ | 加密、字段 allowlist、一般化的错误消息 |
 | **D**enial of service（阻断服务） | 它能被打爆吗？ | 速率限制、输入大小上限、逾时 |
 | **E**levation of privilege（权限提升） | 用户能取得不该有的权限吗？ | 授权检查、最小权限 |
@@ -269,7 +269,7 @@ function validateUpload(file: UploadedFile) {
 }
 ```
 
-## 处理依赖包稽核结果
+## 处理依赖包审计结果
 
 包管理器的 audit 反馈的是已知的安全通报；它不能证明包可信，也不能证明有漏洞的代码真的会被运行到。用这个决策树：
 
@@ -409,7 +409,7 @@ container.textContent = await llm.reply(userMessage);
 ### Infrastructure
 - [ ] 安全 header 已设置（CSP、HSTS 等）
 - [ ] CORS 限制在已知 origin
-- [ ] 依赖包已做漏洞稽核
+- [ ] 依赖包已做漏洞审计
 - [ ] 错误消息不曝露内部细节
 
 ### Supply Chain

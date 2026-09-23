@@ -20,7 +20,7 @@ description: 管理淘汰（deprecation）与迁移（migration）。Use when re
 - 规划新系统的生命周期（淘汰规划从设计期就开始）
 - 决定要继续维护 legacy 系统，还是投资迁移
 
-## 内核原则
+## 核心原则
 
 ### 代码是负债
 

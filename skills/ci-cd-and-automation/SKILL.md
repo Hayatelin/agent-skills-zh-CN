@@ -1,6 +1,6 @@
 ---
 name: ci-cd-and-automation
-description: 自动化 CI/CD pipeline 的建置。Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
+description: 自动化 CI/CD pipeline 的构建。Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
 ---
 
 # CI/CD and Automation
@@ -211,7 +211,7 @@ deploy-preview:
 
 Feature flag 让“部署”与“发布”解耦。把未完成或高风险的功能藏在 flag 后面部署出去，你就能：
 
-- **把代码出货但先不激活。** 早点 merge 进 main，准备好了再激活。
+- **把代码发布但先不激活。** 早点 merge 进 main，准备好了再激活。
 - **不用重新部署就能回退。** 关掉 flag，而不是 revert 代码。
 - **对新功能做 canary。** 先开给 1% 用户，再 10%，再 100%。
 - **跑 A/B 测试。** 比较有无该功能的行为差异。

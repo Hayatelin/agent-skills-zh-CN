@@ -295,7 +295,7 @@ code review 有一部分就是依赖包的 review：
 2. **一次变更只升一个包。** 一个一个升、一个一个 merge（或以小的相关群组为单位）。批量升版把 build 弄坏时，你已经无从得知是哪个包害的；单一包的变更则让成因一目了然、revert 也干净。
 3. **让测试来裁决。** 升级的验收标准是升级*前后*测试都全绿，而不是“它装起来了”。如果该包行为周边的覆盖率很薄，那个缺口才是真正的发现——先补一个测试。
 4. **注意 transitive 依赖图。** 大部分安装的包都不是谁直接选的。要 review lockfile 的 diff，不是只看 `package.json`；单一个直接升版可能连带拉进数十个间接变更。
-5. **保持 lockfile 诚实。** 把它 commit 进去、review 它的 diff，而且绝不手动编辑。lockfile 才是真正钉住“实际出货内容”的东西。
+5. **保持 lockfile 诚实。** 把它 commit 进去、review 它的 diff，而且绝不手动编辑。lockfile 才是真正钉住“实际发布内容”的东西。
 
 关于 `npm audit` 发现的分流以及供应链风险（typosquatting、维护者帐号被入侵），请依循 `security-and-hardening` skill——本节谈的是升级*流程*，那边谈的是安全性的判定。
 
