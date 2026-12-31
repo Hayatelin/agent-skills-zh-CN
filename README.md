@@ -1,5 +1,17 @@
 # Agent Skills 简体中文版（agent-skills-zh-CN）
 
+## 版本说明
+
+这里的翻译对应原版 commit [`ff2df4c`](https://github.com/addyosmani/agent-skills/commit/ff2df4c07e7836a092ed28e1e9b42f4d6009280c)（2026-07-24），之后原版的改动都没有收进来。最新内容请看原版 [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)。
+
+使用前请留意：
+
+- `security-and-hardening` 里的 OWASP 编号是旧版。例如不安全设计写成 A04，原版现在是 A06:2025；供应链写成 A06，原版现在是 A03:2025。
+- 原版现在有 26 个 skill，这里是 24 个，少了 `constraint-driven-development` 和 `accessibility-engineering`。
+- 部分 skill 会提到 `references/` 和 `agents/` 里的文件，这个 repo 没有收录，请到原版查看。
+
+---
+
 > 给 AI coding agent 的正式工程 skill 库，24 个，涵盖整个开发生命周期。
 
 这是 [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 的**简体中文本地化版本**。原项目作者 Addy Osmani 是 Google Chrome 团队的工程领导，把资深工程师实际在用的工作流程、质量关卡与最佳实践，写成 AI agent 看得懂、而且会一致遵守的 skill。
